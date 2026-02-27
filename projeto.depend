@@ -1,0 +1,54 @@
+# depslib dependency file v1.0
+1737679007 source:c:\users\pedro\code\projeto\main.cpp
+	<raylib.h>
+	<cmath>
+	<cstring>
+	<cstdio>
+	<cstdlib>
+
+1759933515 c:\users\pedro\code\projeto\raylib\src\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
+1762307917 source:d:\downloads\projeto_arthur\projeto\main.cpp
+	"raylib.h"
+	"mover.h"
+
+1759933515 d:\downloads\projeto_arthur\projeto\raylib\src\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
+1771796768 source:d:\downloads\projeto_arthur\projeto\mover.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	<unistd.h>
+	<sys/types.h>
+	<signal.h>
+
+1769687562 d:\downloads\projeto_arthur\projeto\mover.h
+
+1762307899 source:d:\downloads\projeto_arthur\projeto\mover.h
+
+1769876837 source:d:\downloads\projeto_arthur\projeto\main.c
+	"raylib.h"
+	"mover.h"
+	<stdlib.h>
+
+1769876837 source:c:\users\pedro\code\projeto\main.c
+	"raylib.h"
+	"mover.h"
+	<stdlib.h>
+
+1769687562 c:\users\pedro\code\projeto\mover.h
+
+1771805277 source:c:\users\pedro\code\projeto\mover.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	<unistd.h>
+	<sys/types.h>
+	<signal.h>
+
